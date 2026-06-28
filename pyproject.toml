@@ -1,0 +1,8 @@
+[project]
+name = "ntpd-12"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.4",
+    "sqlalchemy>=2.0.51",
+]
